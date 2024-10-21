@@ -13,7 +13,7 @@ KU-Hub is a **community platform** that allows users to **share** summary sheets
 * [[Sequence Diagram]]
 
 
-## Iteration Plans 🔄
+## Iteration Plans
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
 * [[Iteration 3 Plan]]
@@ -21,10 +21,10 @@ KU-Hub is a **community platform** that allows users to **share** summary sheets
 * [[Iteration 5 Plan]]
 * [[Iteration 6 Plan]]
 
-## Project Board 🚀
+## Project Board
 * [Project Board](https://github.com/users/SmileyFaceZ/projects/2)
 
-## Retrospectives 🎥
+## Retrospectives
 * [Iteration 1 Retrospective](https://github.com/SmileyFaceZ/KU-Hub/wiki/Iteration-1-Retrospective)
 * [Iteration 2 Retrospective](https://github.com/SmileyFaceZ/KU-Hub/wiki/Iteration-2-Retrospective)
 * [[Iteration 3 Retrospective]]
